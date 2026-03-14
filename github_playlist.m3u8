@@ -1,0 +1,11 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-group",LANGUAGE="hin",NAME="2nd Dub NF Audio~Toonworld4all.me",DEFAULT=YES,AUTOSELECT=YES,URI="https://raw.githubusercontent.com/arorapravit0/f69eeb855062f3d9_part1/refs/heads/master/audio_0/github_playlist.m3u8?_cb=1773491627"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-group",LANGUAGE="hin",NAME="1st Dub TV Audio~Toonworld4all.me",DEFAULT=NO,AUTOSELECT=NO,URI="https://raw.githubusercontent.com/arorapravit0/f69eeb855062f3d9_part1/refs/heads/master/audio_1/github_playlist.m3u8?_cb=1773491627"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-group",LANGUAGE="eng",NAME="Toonworld4all.me",DEFAULT=NO,AUTOSELECT=NO,URI="https://raw.githubusercontent.com/arorapravit0/f69eeb855062f3d9_part1/refs/heads/master/audio_2/github_playlist.m3u8?_cb=1773491627"
+#EXT-X-STREAM-INF:BANDWIDTH=5000000,RESOLUTION=1920x1080,AUDIO="audio-group"
+1080p/github_1080p.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=2500000,RESOLUTION=1280x720,AUDIO="audio-group"
+720p/github_720p.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=1000000,RESOLUTION=852x480,AUDIO="audio-group"
+480p/github_480p.m3u8
